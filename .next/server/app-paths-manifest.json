@@ -1,0 +1,5 @@
+{
+  "/analyzer/page": "app/analyzer/page.js",
+  "/page": "app/page.js",
+  "/generator/page": "app/generator/page.js"
+}
